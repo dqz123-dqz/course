@@ -26,6 +26,34 @@
 *.sql
 *.sqlite
 
+# Python #
+###########
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+*.cover
+.coverage
+htmlcov/
+
+# Chrome / Selenium artifacts #
+################################
+chromedriver
+chromedriver.exe
+
 # OS generated files #
 ######################
 .DS_Store
